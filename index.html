@@ -34,7 +34,7 @@
     -webkit-font-smoothing: antialiased; overflow-x: hidden;
   }
   a { color: inherit; text-decoration: none; }
-  img { max-width: 100%; display: block; }
+  img { max-width: 100%; height: auto; display: block; }
   .wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
 
   /* ---------- Navegação translúcida ---------- */
@@ -68,7 +68,7 @@
       radial-gradient(30% 40% at 62% 55%, rgba(255,122,61,0.14), transparent 70%);
     filter: blur(10px);
   }
-  .hero .logo { width: auto; max-width: min(440px, 80%); max-height: 38vh; margin: 0 auto 1.8rem; filter: drop-shadow(0 30px 60px rgba(0,0,0,.55)); }
+  .hero .logo { width: auto; height: auto; max-width: min(440px, 80%); max-height: 38vh; object-fit: contain; margin: 0 auto 1.8rem; filter: drop-shadow(0 30px 60px rgba(0,0,0,.55)); }
   .eyebrow { color: var(--teal); font-weight: 600; font-size: .95rem; letter-spacing: .01em; margin-bottom: .6rem; }
   h1 {
     font-size: clamp(2.4rem, 6.2vw, 4.6rem); line-height: 1.04; letter-spacing: -0.035em; font-weight: 700;
@@ -183,7 +183,7 @@
 
   /* Final CTA */
   .final { text-align: center; padding: 6rem 0 5rem; }
-  .final img { width: 140px; margin: 0 auto 1.4rem; }
+  .final img { width: 140px; height: 140px; margin: 0 auto 1.4rem; }
   footer { border-top: 1px solid var(--card-edge); padding: 2rem 0 3rem; color: #71717a; font-size: .8rem; text-align: center; }
 
   /* Reveal */
@@ -236,7 +236,7 @@
         <span>Baixar para Mac<small>Instalador · AU + VST3 + App · Intel e Apple Silicon</small></span>
       </a>
     </div>
-    <p class="free"><b>Gratuito</b> nesta versão de lançamento · v0.3 · Criado por <b style="color:var(--text)">Sekão Silva</b></p>
+    <p class="free"><b>Gratuito</b> nesta versão de lançamento · v0.4 · Criado por <b style="color:var(--text)">Sekão Silva</b></p>
   </div>
 </header>
 
